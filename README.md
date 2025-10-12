@@ -64,7 +64,7 @@ Profitability varied across **geographies**, and trend analysis showed **seasona
 ![Financial Dashboard](6.jpg)
 ![Financial Dashboard](7.jpg)
 ![Financial Dashboard](8.jpg)
-![Financial Dashboard](.jpg)
+![Financial Dashboard](9.jpg)
 
 ---
 
