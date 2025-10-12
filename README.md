@@ -1,5 +1,10 @@
 # 📊 Financial Sales & Profitability Dashboard | Power BI  
 
+---
+## 📅 Project Duration
+**Apirl 2025 – Apirl 2025**
+---
+
 ## 🔹 Business Problem Addressed  
 Organizations struggle with tracking the financial impact of discounts, understanding profitability across segments, and identifying growth trends.  
 This project delivers a **finance-ready Power BI dashboard** that provides actionable insights into **sales performance, cost management, and profit margins**.  
