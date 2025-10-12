@@ -60,11 +60,11 @@ Profitability varied across **geographies**, and trend analysis showed **seasona
 
 ## 📸 Dashboard Preview  
 (Add screenshots here)  
-![Financial Dashboard](./Dashboard_Screenshots/5.jpg)
-![Financial Dashboard](./Dashboard_Screenshots/6.jpg)
-![Financial Dashboard](./Dashboard_Screenshots/7.jpg)
-![Financial Dashboard](./Dashboard_Screenshots/8.jpg)
-![Financial Dashboard](./Dashboard_Screenshots/9.jpg)
+![Financial Dashboard](5.jpg)
+![Financial Dashboard](6.jpg)
+![Financial Dashboard](7.jpg)
+![Financial Dashboard](8.jpg)
+![Financial Dashboard](.jpg)
 
 ---
 
